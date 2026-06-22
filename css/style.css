@@ -1,0 +1,177 @@
+/*----------------------------------------------------------------------------- */
+/*----------------------------------------------------------------------------- */
+/* HEADER --------------------------------------------------------------------- */
+header {
+    background-color: #fcd5d5;
+    text-align: center;
+    padding: 1.5rem 2rem;
+}
+
+/* ------- Título principal h1: más grande y en negrita (Montserrat) */
+header h1 {
+    color: #1A1A1A;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.8rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* ------- Subtítulo h2:*/
+header h2 {
+    color: #7A6B6B;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    text-align: center;
+}
+
+/* ------- Enlaces del menú de navegación (con clase) */
+.nav-link {
+    color: #1A1A1A;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+
+
+
+
+/*----------------------------------------------------------------------------- */
+/*----------------------------------------------------------------------------- */
+/* MAIN ----------------------------------------------------------------------- */
+
+/* ------- Títulos h2 dentro del main: con barra rosa a la izquierda */
+main h2 {
+    color: #1A1A1A;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    text-align: left;
+    border-left: 6px solid #F4A7A7;
+}
+
+/* ------- Títulos h3: más chicos que h2, pero más grandes que p */
+main h3 {
+    color: #1A1A1A;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-align: left;
+}
+
+/* ------- Párrafos: */
+main p {
+    color: #333333;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    line-height: 1.6;
+}
+
+/* ------- Cada elemento de listas: */
+main ul li {
+    color: #1A1A1A;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    background-color: #F5F0F0;
+    border: 1px solid #D4C9C9;
+    border-radius: 30px;
+}
+
+
+/* ------- Tarjetas de planes. ARTICLES!!! redondeados*/
+main article {
+    background-color: #F9F2F2;
+    border-radius: 12px;
+    text-align: left;
+}
+
+/* ------- Dentro de los articles, acá el h2 no tiene barra para evitar duplicación */
+main article h2 {
+    border-left: none;
+    font-size: 1.8rem;
+}
+
+/* ------- Clase para botones destacados (ej: "Ver tipos de planes") */
+main a.destacado {
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    background-color: #F4A7A7;
+    border: 2px solid #F4A7A7;
+    border-radius: 30px;
+    text-decoration: none;
+    text-align: center;
+    /* Este es para que se vea como un boton, tiene mas espacio alrededor */
+    display: inline-block;
+    padding: 0.6rem 1.8rem;
+}
+
+
+
+/*----------------------------------------------------------------------------- */
+/*----------------------------------------------------------------------------- */
+/* FOOTER --------------------------------------------------------------------- */
+
+/* ------- Fondo negro, texto centrado y borde superior rosa */
+footer {
+    background-color: #fcd5d5;
+    text-align: center;
+    border-top: 10px solid #ffffff;
+}
+
+/* ------- Título de redes sociales en el footer: color rosa salmón */
+footer h3 {
+    color: #000000;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* Lista de redes sociales: sin viñetas y centrada */
+footer ul {
+    list-style: none;
+    text-align: center;
+}
+
+/* ------- Enlaces de las redes: */
+footer ul li a {
+    color: #000000;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+
+}
+
+
+/* ------- Texto de copyright y dirección: blanco, un poco más chico */
+footer p {
+    color: #000000;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 400;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
